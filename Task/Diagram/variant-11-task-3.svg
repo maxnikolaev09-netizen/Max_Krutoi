@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-label="Логическая схема для задачи 3 варианта 11">
+  <rect width="1120" height="470" fill="#000"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <g stroke="#8a8a8a">
+      <path d="M60 76V104 M60 90H180"/>
+      <path d="M60 206V234 M60 220H180"/>
+      <path d="M60 336V364 M60 350H180"/>
+      <path d="M95 350V430H735V355H760"/>
+      <path d="M742 250H880V270H920"/>
+    </g>
+    <g stroke="#00ed24">
+      <path d="M228 90H280V125H330"/>
+      <path d="M228 220H280V165H330"/>
+      <path d="M430 145H520V225H570"/>
+      <path d="M520 145V300H760"/>
+      <path d="M665 250H695"/>
+      <path d="M228 350H500V270H570"/>
+      <path d="M860 330H885V315H920"/>
+      <path d="M1020 290H1080"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#bdbdbd" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M180 70L215 90L180 110Z"/><circle cx="222" cy="90" r="6" fill="#000"/>
+    <path d="M180 200L215 220L180 240Z"/><circle cx="222" cy="220" r="6" fill="#000"/>
+    <path d="M180 330L215 350L180 370Z"/><circle cx="222" cy="350" r="6" fill="#000"/>
+    <path d="M330 105H370C405 105 430 121 430 145C430 169 405 185 370 185H330Z"/>
+    <path d="M570 200H615C650 200 665 220 665 250C665 280 650 300 615 300H570Z"/>
+    <path d="M695 230L730 250L695 270Z"/><circle cx="737" cy="250" r="6" fill="#000"/>
+    <path d="M760 280Q790 330 760 380Q820 380 860 330Q820 280 760 280Z"/>
+    <path d="M920 230Q950 290 920 350Q985 350 1020 290Q985 230 920 230Z"/>
+  </g>
+  <g fill="#d5d5d5" font-family="Arial, sans-serif">
+    <text x="29" y="98" font-size="25">X</text>
+    <text x="29" y="228" font-size="25">Z</text>
+    <text x="29" y="358" font-size="25">Y</text>
+    <text x="51" y="137" font-size="19">L</text>
+    <text x="51" y="267" font-size="19">L</text>
+    <text x="51" y="397" font-size="19">L</text>
+    <text x="1045" y="240" font-size="25">F</text>
+    <text x="1028" y="280" font-size="14" fill="#fff">5V</text>
+    <text x="1050" y="335" font-size="22">H</text>
+  </g>
+  <circle cx="520" cy="145" r="5" fill="#d5d5d5"/>
+  <circle cx="95" cy="350" r="5" fill="#d5d5d5"/>
+</svg>

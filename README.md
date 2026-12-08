@@ -5,6 +5,6 @@
 
 # ЗАДАНИЯ:
 
-[Домашние задание 1](/Task/task11.md)
+[Домашнее задание 1](/Task/variant-11.md)
 
-[Diagram](/Task/Diagram/export.md)
+[Схема задачи 3](/Task/Diagram/task-3.md)

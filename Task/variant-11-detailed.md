@@ -33,6 +33,12 @@
 - $Y \vee X \vee Z \vee \overline{X} = Y \vee Z \vee (X \vee \overline{X}) = Y \vee Z \vee 1 = 1$.
 **Ответ:** $1$ (тождественно истинно).
 
+**Схема:**
+
+![Логическая схема задачи 3](Diagram/variant-11-task-3.svg)
+
+[Открыть схему в Falstad](https://www.falstad.com/s.py?s=dOIIUR).
+
 ---
 
 ## Задача 4
@@ -53,10 +59,6 @@ $$
 $$
 
 **Ответ:** $\overline{A} \wedge \overline{B}$, или $\overline{(A \vee B)}$.
-
-**Схема:**
-
-![Логическая схема варианта 11](Diagram/variant-11.png)
 
 ---
 
