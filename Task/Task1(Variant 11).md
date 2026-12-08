@@ -38,10 +38,21 @@
 ## Задача 4
 **Дано:** $(B \vee \overline{A}) \wedge (\overline{B} \vee A) \wedge \overline{B}$.
 **Решение:**
-- Раскрываем: $(B \vee \overline{A}) \wedge \overline{B} = (B \wedge \overline{B}) \vee (\overline{A} \wedge \overline{B})$;
-- $B \wedge \overline{B} = 0 \Rightarrow \overline{A} \wedge \overline{B}$;
-- $(\overline{A} \wedge \overline{B}) \wedge (\overline{B} \vee A) = (\overline{A} \wedge \overline{B} \wedge \overline{B}) \vee (\overline{A} \wedge A \wedge \overline{B}) = \overline{A} \wedge \overline{B}$.
-**Ответ:** $\overline{A} \wedge \overline{B}$.
+
+По дистрибутивному закону раскрываем скобки, а в конце применяем второй закон де Моргана:
+
+$$
+\begin{aligned}
+&(B \vee \overline{A}) \wedge (\overline{B} \vee A) \wedge \overline{B} \\
+&= ((B \wedge \overline{B}) \vee (\overline{A} \wedge \overline{B})) \wedge (\overline{B} \vee A) && \text{(дистрибутивность)} \\
+&= (\overline{A} \wedge \overline{B}) \wedge (\overline{B} \vee A) && \text{(}B \wedge \overline{B} = 0\text{)} \\
+&= (\overline{A} \wedge \overline{B} \wedge \overline{B}) \vee (\overline{A} \wedge \overline{B} \wedge A) && \text{(дистрибутивность)} \\
+&= \overline{A} \wedge \overline{B} && \text{(} \overline{B} \wedge \overline{B} = \overline{B},\; A \wedge \overline{A} = 0\text{)} \\
+&= \overline{(A \vee B)} && \text{(второй закон де Моргана).}
+\end{aligned}
+$$
+
+**Ответ:** $\overline{A} \wedge \overline{B}$, или $\overline{(A \vee B)}$.
 
 ---
 
