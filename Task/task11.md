@@ -72,6 +72,10 @@ $$
 
 **Ответ:** $\overline{A} \wedge \overline{B}$, или $\overline{(A \vee B)}$.
 
+**Схема:**
+
+![Логическая схема варианта 11](Diagram/variant-11.png)
+
 ---
 
 ## Задача 5

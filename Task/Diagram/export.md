@@ -1,4 +1,7 @@
-# Link
-https://www.falstad.com/s.py?s=NhR0pm
+# Схема варианта 11
 
-![diagram](diagram.png)
+Схема реализует упрощённую формулу задачи 4:
+
+$$F = \overline{(A \vee B)} = \overline{A} \wedge \overline{B}.$$
+
+![Логическая схема варианта 11](variant-11.png)
