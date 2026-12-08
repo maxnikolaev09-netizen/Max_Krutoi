@@ -1,3 +1,5 @@
+# Вариант 11: решения задач
+
 ## Задача 1
 **Дано:** $\overline{(X > 2) \vee (X < 2)} \vee (X > 4)$, $X = 1$.
 **Решение:**
@@ -13,21 +15,22 @@
 ## Задача 2
 **Дано:** «Если в треугольнике любая его медиана не является высотой и биссектрисой, то этот треугольник не равнобедренный и не равносторонний».
 **Решение:**
-- Обозначим: $A$ — «любая медиана не является высотой и биссектрисой», $B$ — «треугольник равнобедренный», $C$ — «треугольник равносторонний»;
+- Обозначим: $A$ — «ни одна медиана не является одновременно высотой и биссектрисой», $B$ — «треугольник равнобедренный», $C$ — «треугольник равносторонний»;
 - Формула: $A \rightarrow (\overline{B} \wedge \overline{C})$;
-- В равнобедренном треугольнике медиана к основанию является высотой и биссектрисой, поэтому если такой медианы нет, треугольник не равнобедренный, а значит и не равносторонний;
-- Следовательно, высказывание является истинным.
+- Если треугольник равнобедренный, его медиана к основанию является высотой и биссектрисой, поэтому $A$ ложно и импликация истинна;
+- Если треугольник не равнобедренный, то он не равносторонний (равносторонний треугольник — частный случай равнобедренного), значит, правая часть импликации истинна;
+- Следовательно, высказывание истинно для любого треугольника.
 **Ответ:** $A \rightarrow (\overline{B} \wedge \overline{C})$, утверждение истинно.
 
 ---
 
 ## Задача 3
-**Дано:** $(\overline{Y} \wedge (\overline{X} \wedge Z)) \rightarrow ((Z \wedge \overline{X}) \vee Y)$.
+**Дано:** $(\overline{Y} \wedge (\overline{X} \wedge \overline{Z})) \rightarrow ((\overline{Z} \wedge \overline{X}) \vee Y)$.
 **Решение:**
 - $A \rightarrow B = \overline{A} \vee B$;
-- $\overline{\overline{Y} \wedge \overline{X} \wedge Z} \vee (Z \wedge \overline{X}) \vee Y = Y \vee X \vee \overline{Z} \vee (Z \wedge \overline{X}) \vee Y$;
-- $\overline{Z} \vee (Z \wedge \overline{X}) = \overline{Z} \vee \overline{X}$;
-- $Y \vee X \vee \overline{Z} \vee \overline{X} = Y \vee (X \vee \overline{X}) \vee \overline{Z} = Y \vee 1 \vee \overline{Z} = 1$.
+- $\overline{\overline{Y} \wedge \overline{X} \wedge \overline{Z}} \vee (\overline{Z} \wedge \overline{X}) \vee Y = Y \vee X \vee Z \vee (\overline{Z} \wedge \overline{X}) \vee Y$;
+- $Z \vee (\overline{Z} \wedge \overline{X}) = Z \vee \overline{X}$;
+- $Y \vee X \vee Z \vee \overline{X} = Y \vee Z \vee (X \vee \overline{X}) = Y \vee Z \vee 1 = 1$.
 **Ответ:** $1$ (тождественно истинно).
 
 ---
