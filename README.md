@@ -5,6 +5,6 @@
 
 # ЗАДАНИЯ:
 
-[Домашнее задание 1](/Task/variant-11.md)
+[Д/з](/HOMEWORK/)
 
-[Схема задачи 3](/Task/Diagram/task-3.md)
+[Картинка бибизяна](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgi43O0TAtlRMVGB8mq4_WCogmMBeZATv8mIsDhjEGlw&s=10)
