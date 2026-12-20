@@ -46,7 +46,7 @@
 <div align="center">
   <h3>
     <a href="./HOMEWORK/">Домашки</a> •
-    <a href="">Фотографии Императора</a> •
+    <a href="./IMPERATOR PHOTO/README.md">Фотографии Императора</a> •
 
   </h3>
 </div>
